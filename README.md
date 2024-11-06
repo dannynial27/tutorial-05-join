@@ -39,3 +39,4 @@ Total: 72
 ```
 
 ## Your Output/Result
+![image](https://github.com/user-attachments/assets/f81b34eb-550c-40f2-a897-6de58c75d645)
